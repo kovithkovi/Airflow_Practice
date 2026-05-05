@@ -1,0 +1,8 @@
+uv init
+uv sync
+.\.venv\Scripts\activate
+
+docker compose up -d 
+ 
+
+aiflow assets list --> it will show all the assets # should be written in exec of container

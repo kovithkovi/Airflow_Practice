@@ -1,0 +1,4 @@
+{"timestamp":"2026-05-04T16:39:51.983136Z","level":"info","event":"DAG bundles loaded: dags-folder","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager","filename":"manager.py","lineno":209}
+{"timestamp":"2026-05-04T16:39:51.988728Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/12_special_dates.py","logger":"airflow.dag_processing.dagbag.BundleDagBag","filename":"dagbag.py","lineno":469}
+{"timestamp":"2026-05-04T16:39:52.155430Z","level":"info","event":"Running the special dates DAG for execution date:  2026-05-03 18:30:00+00:00","logger":"task.stdout"}
+{"timestamp":"2026-05-04T16:39:52.155232Z","level":"info","event":"Done. Returned value was: None","logger":"airflow.task.operators.airflow.providers.standard.decorators.python._PythonDecoratedOperator","filename":"python.py","lineno":229}
